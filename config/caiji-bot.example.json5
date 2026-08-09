@@ -1,0 +1,24 @@
+// 菜鸡Bot 推荐配置示例。
+// 复制需要的片段到 ~/.openclaw/openclaw.json（JSON5 格式）。
+// 密钥一律放 .env（仓库根目录或 ~/.openclaw/.env），不要写进本文件的仓库副本。
+{
+  // ---- 模型：DeepSeek（.env 中提供 DEEPSEEK_API_KEY）----
+  agents: {
+    defaults: {
+      model: { primary: "deepseek/deepseek-v4-pro" },
+    },
+  },
+
+  // ---- TTS：微软 Edge 神经语音（免费、无需 key、美式发音）----
+  // auto: "inbound-audio" 表示收到语音时用语音回复；改成 "always" 则所有回复都带语音。
+  tts: {
+    auto: "inbound-audio",
+    provider: "microsoft",
+    providers: {
+      microsoft: {
+        speakerVoice: "en-US-AriaNeural", // 美式女声；男声可用 en-US-GuyNeural
+        lang: "en-US",
+      },
+    },
+  },
+}
