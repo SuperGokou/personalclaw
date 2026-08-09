@@ -402,7 +402,13 @@ for arch in "${BUILD_ARCHS[@]}"; do
   run_with_locked_swift_packages swift build -c "$BUILD_CONFIG" --product "$PRODUCT" --build-path "$BUILD_PATH" --arch "$arch" -Xlinker -rpath -Xlinker @executable_path/../Frameworks
   restore_swiftpm_resource_sources
   echo "🔨 Building $MLX_TTS_HELPER_PRODUCT ($BUILD_CONFIG) [$arch]"
-  build_mlx_tts_helper "$arch"
+  # 菜鸡Bot speaks through Edge neural TTS, so the on-device MLX voice is a
+  # bonus. Its Metal/MLX toolchain is unavailable on Intel Macs and on hosts
+  # with only the command line tools, and a missing bonus must not cost the
+  # operator the whole app.
+  if ! build_mlx_tts_helper "$arch"; then
+    echo "⚠️  Skipping $MLX_TTS_HELPER_PRODUCT [$arch]: local MLX voice unavailable on this host" >&2
+  fi
 done
 
 BIN_PRIMARY="$(bin_for_arch "$PRIMARY_ARCH")"
@@ -454,17 +460,24 @@ chmod +x "$APP_ROOT/Contents/MacOS/OpenClaw"
 # SwiftPM outputs ad-hoc signed binaries; strip the signature before install_name_tool to avoid warnings.
 /usr/bin/codesign --remove-signature "$APP_ROOT/Contents/MacOS/OpenClaw" 2>/dev/null || true
 
-echo "🚚 Copying MLX TTS helper"
-cp "$(helper_bin_for_arch "$PRIMARY_ARCH")" "$APP_ROOT/Contents/MacOS/$MLX_TTS_HELPER_PRODUCT"
-if [[ "${#BUILD_ARCHS[@]}" -gt 1 ]]; then
+if [[ -f "$(helper_bin_for_arch "$PRIMARY_ARCH")" ]]; then
+  echo "🚚 Copying MLX TTS helper"
+  cp "$(helper_bin_for_arch "$PRIMARY_ARCH")" "$APP_ROOT/Contents/MacOS/$MLX_TTS_HELPER_PRODUCT"
   HELPER_BIN_INPUTS=()
   for arch in "${BUILD_ARCHS[@]}"; do
-    HELPER_BIN_INPUTS+=("$(helper_bin_for_arch "$arch")")
+    helper_bin="$(helper_bin_for_arch "$arch")"
+    if [[ -f "$helper_bin" ]]; then
+      HELPER_BIN_INPUTS+=("$helper_bin")
+    fi
   done
-  /usr/bin/lipo -create "${HELPER_BIN_INPUTS[@]}" -output "$APP_ROOT/Contents/MacOS/$MLX_TTS_HELPER_PRODUCT"
+  if [[ "${#HELPER_BIN_INPUTS[@]}" -gt 1 ]]; then
+    /usr/bin/lipo -create "${HELPER_BIN_INPUTS[@]}" -output "$APP_ROOT/Contents/MacOS/$MLX_TTS_HELPER_PRODUCT"
+  fi
+  chmod +x "$APP_ROOT/Contents/MacOS/$MLX_TTS_HELPER_PRODUCT"
+  /usr/bin/codesign --remove-signature "$APP_ROOT/Contents/MacOS/$MLX_TTS_HELPER_PRODUCT" 2>/dev/null || true
+else
+  echo "⚠️  No $MLX_TTS_HELPER_PRODUCT binary; the app ships without the on-device MLX voice" >&2
 fi
-chmod +x "$APP_ROOT/Contents/MacOS/$MLX_TTS_HELPER_PRODUCT"
-/usr/bin/codesign --remove-signature "$APP_ROOT/Contents/MacOS/$MLX_TTS_HELPER_PRODUCT" 2>/dev/null || true
 
 SPARKLE_FRAMEWORK_PRIMARY="$(sparkle_framework_for_arch "$PRIMARY_ARCH")"
 if [ -d "$SPARKLE_FRAMEWORK_PRIMARY" ]; then
