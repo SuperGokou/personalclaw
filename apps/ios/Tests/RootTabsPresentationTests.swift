@@ -589,7 +589,7 @@ struct RootTabsPresentationTests {
     @Test func `sidebar agent badges use canonical identity fallback`() {
         #expect(RootSidebar.agentBadge(
             name: "Research Agent",
-            identity: ["emoji": AnyCodable(" 🦞 ")]) == "🦞")
+            identity: ["emoji": AnyCodable(" 🐤 ")]) == "🐤")
         #expect(RootSidebar.agentBadge(
             name: "Research Agent",
             identity: ["emoji": AnyCodable("?")]) == "RA")

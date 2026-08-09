@@ -5,7 +5,7 @@
   // ---- 模型：DeepSeek（.env 中提供 DEEPSEEK_API_KEY）----
   agents: {
     defaults: {
-      model: { primary: "deepseek/deepseek-v4-pro" },
+      model: { primary: "deepseek/deepseek-v4-flash" },
     },
   },
 

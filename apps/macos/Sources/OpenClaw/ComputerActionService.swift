@@ -364,7 +364,7 @@ struct ComputerControlPermissionSnapshot: Equatable, Sendable {
         static let staleAccessibilityRemediation = """
         OpenClaw may already appear enabled under System Settings → Privacy & Security → Accessibility. \
         If so, the grant is pinned to an older build: select OpenClaw, remove it with −, then re-add \
-        /Applications/OpenClaw.app.
+        /Applications/CaijiBot.app.
         """
     }
 

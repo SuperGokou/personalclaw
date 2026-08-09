@@ -5,7 +5,7 @@ read_when:
 title: "OpenClaw"
 ---
 
-# OpenClaw 🦞
+# OpenClaw 🐤
 
 <p align="center">
     <img
@@ -22,7 +22,7 @@ title: "OpenClaw"
     />
 </p>
 
-> _"EXFOLIATE! EXFOLIATE!"_ — A space lobster, probably
+> _"EXFOLIATE! EXFOLIATE!"_ — A space 小菜鸡, probably
 
 <p align="center">
   <strong>Any OS gateway for AI agents across Discord, Google Chat, iMessage, Matrix, Microsoft Teams, Signal, Slack, Telegram, WhatsApp, Zalo, and more.</strong><br />

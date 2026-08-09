@@ -356,7 +356,7 @@ class SessionMenu extends OpenClawLightDomElement {
             inputmode="text"
             maxlength="16"
             aria-label=${t("sessionsView.customEmoji")}
-            placeholder="🦞"
+            placeholder="🐤"
             ?disabled=${this.actionDisabled("set-icon")}
             @keydown=${(event: KeyboardEvent) => {
               if (event.key !== "Enter") {

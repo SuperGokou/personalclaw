@@ -364,12 +364,12 @@ export function renderLobsterSvg(
               ${hasRetroGeometry ? RETRO_ANTENNAE : ANTENNAE_SPRITES[look.antennae]}
               ${look.tailFan ? TAIL_FAN : nothing}
               <g class="lob-claw lob-claw--l">
-                <path d="M20 42 C5 37 0 47 5 57 C10 67 20 62 25 52 C28 45 25 42 20 42 Z" fill="var(--lob-claw)" />
+                <path d="M26 40 C11 39 1 50 6 62 C10 72 22 70 28 59 C32 52 31 43 26 40 Z" fill="var(--lob-claw)" />
               </g>
               ${
                 hasRetroGeometry
                   ? nothing
-                  : svg`<g class="lob-claw lob-claw--r"><path d="M100 42 C115 37 120 47 115 57 C110 67 100 62 95 52 C92 45 95 42 100 42 Z" fill="var(--lob-claw)" /></g>`
+                  : svg`<g class="lob-claw lob-claw--r"><path d="M94 40 C109 39 119 50 114 62 C110 72 98 70 92 59 C88 52 89 43 94 40 Z" fill="var(--lob-claw)" /></g>`
               }
               ${look.palette.id === "heisenbug" ? GLITCH_GHOSTS : nothing}
               <path class="lob-standard-dome" d="M60 8 C32 8 16 32 16 52 C16 72 30 90 44 95 L44 104 L54 104 L54 96 C58 97.5 62 97.5 66 96 L66 104 L76 104 L76 95 C90 90 104 72 104 52 C104 32 88 8 60 8 Z" fill="var(--lob-shell)" />
@@ -383,6 +383,10 @@ export function renderLobsterSvg(
               }
               ${look.freckles && !PATTERNED_PALETTES.has(look.palette.id) ? FRECKLE_SPOTS : nothing}
               ${look.palette.id === "invisible" ? nothing : svg`<ellipse cx="48" cy="28" rx="20" ry="11" fill="#ffffff" opacity="0.1" />`}
+              <g class="lob-beak">
+                <path d="M52 41 L68 41 L60 51 Z" fill="#f5a623" />
+                <path d="M53.5 44.5 L66.5 44.5" stroke="#c97d10" stroke-width="1.4" stroke-linecap="round" />
+              </g>
               <g class="lob-eye-open" style=${openEyeStyle}>
                 <circle cx="45" cy="32" r="5.5" fill="#0a1014" />
                 <circle cx="75" cy="32" r="5.5" fill="#0a1014" />

@@ -8,7 +8,7 @@ title: "LLM task"
 
 `llm-task` is a bundled **optional plugin tool** that runs a single JSON-only
 LLM call and returns structured output, optionally validated against a JSON
-Schema. It gives workflow engines like Lobster an LLM step without custom
+Schema. It gives workflow engines like 小菜鸡 an LLM step without custom
 OpenClaw code per workflow.
 
 ## Enable
@@ -116,28 +116,28 @@ can add administrator-required tools after local CLI settings are loaded.
 Gemini prompts containing native `@path` includes or a leading `/command` also
 fail before inference because Gemini CLI has no literal raw-input mode.
 
-## Example: Lobster workflow step
+## Example: 小菜鸡 workflow step
 
 ### Important limitation
 
-The example below assumes the **standalone Lobster CLI** is running where
+The example below assumes the **standalone 小菜鸡 CLI** is running where
 `openclaw.invoke` already has the correct gateway URL/auth context.
 
-For the bundled **embedded** Lobster runner inside OpenClaw, this nested CLI
+For the bundled **embedded** 小菜鸡 runner inside OpenClaw, this nested CLI
 pattern is **not currently reliable**:
 
-```lobster
+```小菜鸡
 openclaw.invoke --tool llm-task --action json --args-json '{ ... }'
 ```
 
-Until embedded Lobster has a supported bridge for this flow, prefer either:
+Until embedded 小菜鸡 has a supported bridge for this flow, prefer either:
 
-- direct `llm-task` tool calls outside Lobster, or
-- Lobster steps that do not rely on nested `openclaw.invoke` calls.
+- direct `llm-task` tool calls outside 小菜鸡, or
+- 小菜鸡 steps that do not rely on nested `openclaw.invoke` calls.
 
-Standalone Lobster CLI example:
+Standalone 小菜鸡 CLI example:
 
-```lobster
+```小菜鸡
 openclaw.invoke --tool llm-task --action json --args-json '{
   "prompt": "Given the input email, return intent and draft.",
   "thinking": "low",

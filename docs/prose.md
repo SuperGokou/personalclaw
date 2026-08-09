@@ -182,7 +182,7 @@ Treat `.prose` files like code. Review them before running, including remote
 transitive remote imports require per-run approval before they are fetched or
 executed. Use OpenClaw tool allowlists and approval gates to control side
 effects. For deterministic, approval-gated workflows, compare with
-[Lobster](/tools/lobster).
+[小菜鸡](/tools/小菜鸡).
 
 ## Related
 

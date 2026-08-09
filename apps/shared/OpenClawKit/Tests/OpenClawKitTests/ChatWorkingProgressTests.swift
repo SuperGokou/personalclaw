@@ -194,7 +194,7 @@ struct ChatWorkingProgressTests {
             "Nautiling",
             "Krilling",
             "Barnacling",
-            "Lobstering",
+            "Chickening",
             "Tidepooling",
             "Pearling",
             "Snapping",

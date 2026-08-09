@@ -2,13 +2,13 @@
 set -euo pipefail
 
 # Build and bundle OpenClaw into a minimal .app we can open.
-# Outputs to dist/OpenClaw.app
+# Outputs to dist/CaijiBot.app
 
 ROOT_DIR="$(cd "$(dirname "$0")/.." && pwd)"
 source "$ROOT_DIR/scripts/lib/plistbuddy.sh"
 source "$ROOT_DIR/scripts/lib/swift-toolchain.sh"
 source "$ROOT_DIR/scripts/lib/build-metadata.sh"
-DEFAULT_APP_ROOT="$ROOT_DIR/dist/OpenClaw.app"
+DEFAULT_APP_ROOT="$ROOT_DIR/dist/CaijiBot.app"
 APP_ROOT="${OPENCLAW_PACKAGE_APP_ROOT:-$DEFAULT_APP_ROOT}"
 case "$APP_ROOT" in
   "$ROOT_DIR/dist/"*) ;;
@@ -58,11 +58,16 @@ fi
 IFS=' ' read -r -a BUILD_ARCHS <<< "$BUILD_ARCHS_VALUE"
 PRIMARY_ARCH="${BUILD_ARCHS[0]}"
 SPARKLE_PUBLIC_ED_KEY="${SPARKLE_PUBLIC_ED_KEY:-AGCY8w5vHirVfGGDGc8Szc5iuOqupZSh9pMj/Qs67XI=}"
-SPARKLE_FEED_URL="${SPARKLE_FEED_URL:-https://raw.githubusercontent.com/openclaw/openclaw/main/appcast.xml}"
-AUTO_CHECKS=true
+# This fork ships no signed appcast, and upstream's feed would replace 菜鸡Bot
+# with a stock OpenClaw build. App updates come from `openclaw update` instead,
+# so Sparkle stays off unless a feed is passed in explicitly.
+SPARKLE_FEED_URL="${SPARKLE_FEED_URL:-}"
+AUTO_CHECKS=false
+if [[ -n "$SPARKLE_FEED_URL" && "$BUNDLE_ID" != *.debug ]]; then
+  AUTO_CHECKS=true
+fi
 if [[ "$BUNDLE_ID" == *.debug ]]; then
   SPARKLE_FEED_URL=""
-  AUTO_CHECKS=false
 fi
 
 sparkle_canonical_build_from_version() {

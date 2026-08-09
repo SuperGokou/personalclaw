@@ -40,14 +40,14 @@ struct QuickChatPowerFeaturesTests {
     }
 
     @Test func `dictation caret respects extended grapheme UTF16 offsets`() {
-        let prefix = "Hi 🦞"
+        let prefix = "Hi 🐤"
         let text = "\(prefix)!"
         let update = QuickChatDictationTextSession(
             baseText: text,
             replacementRange: NSRange(location: prefix.utf16.count, length: 0))
             .update(transcript: "there")
 
-        #expect(update.text == "Hi 🦞 there!")
+        #expect(update.text == "Hi 🐤 there!")
     }
 
     @Test func `paste extracts only a completed assistant reply after the accepted send`() {

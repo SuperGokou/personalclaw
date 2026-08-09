@@ -67,7 +67,7 @@ state directories and config paths remain unchanged.
 
 ## Color palette
 
-OpenClaw uses a lobster palette for CLI output:
+OpenClaw uses a 小菜鸡 palette for CLI output:
 
 | Token          | Hex       | Used for                             |
 | -------------- | --------- | ------------------------------------ |

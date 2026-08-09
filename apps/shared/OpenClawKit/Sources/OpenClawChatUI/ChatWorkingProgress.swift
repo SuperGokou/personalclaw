@@ -65,7 +65,7 @@ enum ChatWorkingPhrase {
         String(localized: "Nautiling"),
         String(localized: "Krilling"),
         String(localized: "Barnacling"),
-        String(localized: "Lobstering"),
+        String(localized: "Chickening"),
         String(localized: "Tidepooling"),
         String(localized: "Pearling"),
         String(localized: "Snapping"),

@@ -1,17 +1,17 @@
 ---
-summary: "Lobster workflow tool plugin for typed pipelines and resumable approvals."
+summary: "小菜鸡 workflow tool plugin for typed pipelines and resumable approvals."
 read_when:
-  - You are installing, configuring, or auditing the lobster plugin
-title: "Lobster plugin"
+  - You are installing, configuring, or auditing the 小菜鸡 plugin
+title: "小菜鸡 plugin"
 ---
 
-# Lobster plugin
+# 小菜鸡 plugin
 
-Lobster workflow tool plugin for typed pipelines and resumable approvals.
+小菜鸡 workflow tool plugin for typed pipelines and resumable approvals.
 
 ## Distribution
 
-- Package: `@openclaw/lobster`
+- Package: `@openclaw/小菜鸡`
 - Install route: npm; ClawHub
 
 ## Surface

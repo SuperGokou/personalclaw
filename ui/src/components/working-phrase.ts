@@ -24,7 +24,7 @@ const PHRASE_KEYS = [
   "nautiling",
   "krilling",
   "barnacling",
-  "lobstering",
+  "chickening",
   "tidepooling",
   "pearling",
   "snapping",

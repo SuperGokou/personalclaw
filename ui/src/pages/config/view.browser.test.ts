@@ -1627,8 +1627,8 @@ describe("config view", () => {
     resetIn(row("Send shortcut"));
     resetIn(row("Open external sessions in"));
     resetIn(row("Hold microphone button to dictate"));
-    resetIn(row("Lobster visits"));
-    resetIn(row("Lobster sounds"));
+    resetIn(row("小菜鸡来串门"));
+    resetIn(row("小菜鸡叫声"));
 
     expect(resetLocale).toHaveBeenCalledOnce();
     expect(resetTheme).toHaveBeenCalledOnce();
@@ -2054,7 +2054,7 @@ describe("config view", () => {
     });
     const disabledRow = Array.from(
       disabled.container.querySelectorAll<HTMLElement>(".settings-row--toggle"),
-    ).find((candidate) => candidate.textContent?.includes("Lobster sounds"));
+    ).find((candidate) => candidate.textContent?.includes("小菜鸡叫声"));
     const disabledSwitch = disabledRow?.querySelector<HTMLElement & { checked: boolean }>(
       "wa-switch",
     );
@@ -2078,7 +2078,7 @@ describe("config view", () => {
     });
     const enabledRow = Array.from(
       enabled.container.querySelectorAll<HTMLElement>(".settings-row--toggle"),
-    ).find((candidate) => candidate.textContent?.includes("Lobster sounds"));
+    ).find((candidate) => candidate.textContent?.includes("小菜鸡叫声"));
     const enabledSwitch = enabledRow?.querySelector<HTMLElement & { checked: boolean }>(
       "wa-switch",
     );

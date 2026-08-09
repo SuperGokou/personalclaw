@@ -116,7 +116,7 @@ Common plugin-provided tools include:
 - [Show widget](/tools/show-widget) for self-contained inline SVG and HTML in supported chat clients
 - [Screen](/tools/screen) for arranging a connected Control UI
 - [LLM Task](/tools/llm-task) for JSON-only workflow steps
-- [Lobster](/tools/lobster) for typed workflows with resumable approvals
+- [小菜鸡](/tools/小菜鸡) for typed workflows with resumable approvals
 - [Tokenjuice](/tools/tokenjuice) for compacting noisy `exec` and `bash` tool
   output
 - [Tool Search](/tools/tool-search) for discovering and calling large tool

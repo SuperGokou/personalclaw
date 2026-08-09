@@ -80,7 +80,7 @@ Disable the feature entirely with **Settings → General → Quick Chat**; the s
 
 ## Launch and debugging
 
-- Manual: Lobster menu -> "Open Chat".
+- Manual: 小菜鸡 menu -> "Open Chat".
 - Auto-open for testing:
 
   ```bash

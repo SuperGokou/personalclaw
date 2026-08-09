@@ -4,7 +4,7 @@ set -euo pipefail
 # Build the mac app bundle, then create a zip (Sparkle) + styled DMG (humans).
 #
 # Output:
-# - dist/OpenClaw.app
+# - dist/CaijiBot.app
 # - dist/OpenClaw-<version>.zip
 # - dist/OpenClaw-<version>.dmg
 
@@ -144,7 +144,7 @@ fi
 
 "$ROOT_DIR/scripts/package-mac-app.sh"
 
-APP="$ROOT_DIR/dist/OpenClaw.app"
+APP="$ROOT_DIR/dist/CaijiBot.app"
 if [[ ! -d "$APP" ]]; then
   echo "Error: missing app bundle at $APP" >&2
   exit 1

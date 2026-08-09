@@ -34,7 +34,7 @@ JUNANEX_PASSWORD=你的junanex密码
 node openclaw.mjs onboard --install-daemon
 ```
 
-- 模型选择 **DeepSeek API key**（会读取 .env 的 `DEEPSEEK_API_KEY`），默认模型 `deepseek/deepseek-v4-pro`
+- 模型选择 **DeepSeek API key**（会读取 .env 的 `DEEPSEEK_API_KEY`），默认模型 `deepseek/deepseek-v4-flash`
 - 助手名字填 **菜鸡Bot**（写入工作区 IDENTITY.md，决定它在聊天中的自称）
 - `--install-daemon` 会注册 launchd 服务，开机自启
 
@@ -91,13 +91,27 @@ node openclaw.mjs update
 
 git 模式更新：拉取本仓库 main → 安装依赖 → 构建 → 自检（doctor）→ 重启 gateway，每一步带进度显示。也可以在微信里对菜鸡Bot 说「更新」。
 
-## 10. macOS 菜单栏 App（可选）
+## 10. 桌面 App（点图标即用）
+
+一条命令编译并安装到「应用程序」：
 
 ```bash
-cd apps/macos && swift build -c release
+bash scripts/install-caiji-mac-app.sh
 ```
 
-App 显示名与图标已换为菜鸡Bot（首次在 Mac 上编译时验证）。CLI/Gateway 不依赖此 App。
+完成后 `/Applications/CaijiBot.app` 就位，Finder、Dock、Spotlight 里显示为**菜鸡Bot**（图标即你的 logo）。双击图标启动，之后：
+
+- Dock 里会出现菜鸡Bot 图标，点击打开主窗口（Control UI / 聊天 / 看板）
+- 菜单栏也有常驻图标，`⌥ Space` 唤出快速聊天
+- 首次启动 macOS 会依次询问通知、麦克风、屏幕录制、辅助功能权限——按需允许
+
+前置：macOS 15+、Xcode 命令行工具（`xcode-select --install`）。首次编译 Swift 需要几分钟。
+
+重装/更新 App（改了代码或 `git pull` 之后）：重新跑同一条命令即可，脚本会先退出旧进程再覆盖安装。
+
+> App 内的 Sparkle 自动更新已**关闭**——上游的更新源会把菜鸡Bot 覆盖成原版 OpenClaw。App 和 Gateway 的更新统一走 `node openclaw.mjs update`（见第 9 节）。
+
+App 是可选的：CLI 与 Gateway 不依赖它，微信控制也不需要它。
 
 ## 故障排查
 

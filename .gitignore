@@ -7,7 +7,6 @@ docker-compose.sandbox.yml
 dist
 dist-runtime/
 dist-sea/
-pnpm-lock.yaml
 bun.lock
 bun.lockb
 coverage
@@ -50,6 +49,8 @@ apps/swabble/Package.resolved
 **/ModuleCache/
 bin/
 bin/clawdbot-mac
+!skills/sherpa-onnx-tts/bin/
+!skills/sherpa-onnx-tts/bin/**
 apps/macos/.build-local/
 apps/macos/.swiftpm/
 apps/shared/MoltbotKit/.swiftpm/
@@ -118,8 +119,14 @@ USER.md
 *.tgz
 *.tar.gz
 *.zip
+!test/fixtures/hooks-install/*.tgz
+!test/fixtures/hooks-install/*.zip
+!test/fixtures/plugins-install/*.tgz
+!test/fixtures/plugins-install/*.zip
 .idea
-.vscode/
+.vscode/*
+!.vscode/launch.json
+!.vscode/tasks.json
 
 # local tooling
 .antigravitycli/

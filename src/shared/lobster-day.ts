@@ -1,4 +1,4 @@
-// Shared "lobster day" calendar hash: the CLI banner's ASCII cousin and the
+// Shared "chick day" calendar hash: the CLI banner's ASCII cousin and the
 // Control UI pet coordinate wardrobe through this one function, so both
 // surfaces always agree on the date. Roughly one day in sixteen hits.
 

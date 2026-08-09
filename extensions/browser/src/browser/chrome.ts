@@ -1179,7 +1179,7 @@ export async function launchOpenClawChrome(
         downloadDir: DEFAULT_DOWNLOAD_DIR,
         mockKeychain: useMockKeychain,
       });
-      log.info(`🦞 openclaw browser profile decorated (${profile.color})`);
+      log.info(`🐤 openclaw browser profile decorated (${profile.color})`);
     } catch (err) {
       log.warn(`openclaw browser profile decoration failed: ${String(err)}`);
     }

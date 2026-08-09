@@ -5,13 +5,13 @@ read_when:
 title: "Credits"
 ---
 
-OpenClaw = CLAW + TARDIS: every space lobster needs a time and space machine.
+OpenClaw = CLAW + TARDIS: every space 小菜鸡 needs a time and space machine.
 
 ## Credits
 
-- **Peter Steinberger** ([@steipete](https://x.com/steipete)) - Creator, lobster whisperer
+- **Peter Steinberger** ([@steipete](https://x.com/steipete)) - Creator, 小菜鸡 whisperer
 - **Mario Zechner** ([@badlogicc](https://x.com/badlogicgames)) - Pi creator, security pen tester
-- **Clawd** - The space lobster who demanded a better name
+- **Clawd** - The space 小菜鸡 who demanded a better name
 
 ## Core contributors
 

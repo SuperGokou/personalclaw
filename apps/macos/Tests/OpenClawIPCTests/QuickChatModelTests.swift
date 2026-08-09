@@ -403,11 +403,11 @@ struct QuickChatModelTests {
             id: "molty",
             name: "Molty",
             identity: [
-                "emoji": AnyCodable("🦞"),
+                "emoji": AnyCodable("🐤"),
                 "avatarUrl": AnyCodable("data:image/png;base64,\(imageData.base64EncodedString())"),
             ])
         let dataDisplay = QuickChatAgentDisplay(summary: dataSummary)
-        #expect(dataDisplay.emoji == "🦞")
+        #expect(dataDisplay.emoji == "🐤")
         #expect(dataDisplay.avatar == .image(imageData))
         #expect(dataDisplay.monogram == "M")
 
@@ -641,7 +641,7 @@ struct QuickChatModelTests {
                 Self.agentsResult(defaultID: "main", agentIDs: ["main"], names: ["Molty"])
             },
             agentIdentityProvider: { _ in
-                QuickChatAgentDisplay(id: "main", name: "Molty", emoji: "🦞")
+                QuickChatAgentDisplay(id: "main", name: "Molty", emoji: "🐤")
             },
             sendProvider: sendHandler ?? { _, _, _, _, _, _ in
                 if let sendError { throw sendError }
@@ -674,7 +674,7 @@ struct QuickChatModelTests {
                     id: id,
                     kind: kinds.indices.contains(index) ? kinds[index] : nil,
                     name: names.indices.contains(index) ? names[index] : id,
-                    identity: ["emoji": AnyCodable("🦞")])
+                    identity: ["emoji": AnyCodable("🐤")])
             })
     }
 }

@@ -593,7 +593,7 @@ struct GeneralSettings: View {
                         text: self.$state.remoteProjectRoot)
                     self.advancedTextField(
                         "CLI path",
-                        placeholder: "/Applications/OpenClaw.app/.../openclaw",
+                        placeholder: "/Applications/CaijiBot.app/.../openclaw",
                         text: self.$state.remoteCliPath)
                 }
                 .padding(.top, 10)

@@ -116,4 +116,4 @@ taskFlow.finish({
 
 ## Related example
 
-- `skills/taskflow/examples/inbox-triage.lobster`
+- `skills/taskflow/examples/inbox-triage.小菜鸡`

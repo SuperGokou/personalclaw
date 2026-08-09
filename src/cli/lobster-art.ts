@@ -25,6 +25,6 @@ export function pickCliLobsterArt(now: Date, env: NodeJS.ProcessEnv = process.en
   }
   return expectDefined(
     LOBSTER_ARTS[(lobsterDayHash(now) >>> 8) % LOBSTER_ARTS.length],
-    "lobster arts entry at (lobster day hash(now) >>> 8) % lobster arts.length",
+    "chick arts entry at (chick day hash(now) >>> 8) % chick arts.length",
   );
 }

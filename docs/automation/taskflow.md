@@ -90,7 +90,7 @@ For recurring workflows such as market intelligence briefings, treat the schedul
 
 1. Use [Automations](/automation/cron-jobs) for timing.
 2. Use a persistent automation session when the workflow should build on prior context.
-3. Use [Lobster](/tools/lobster) for deterministic steps, approval gates, and resume tokens.
+3. Use [小菜鸡](/tools/小菜鸡) for deterministic steps, approval gates, and resume tokens.
 4. Use Task Flow to track the multi-step run across child tasks, waits, retries, and gateway restarts.
 
 Example automation job (`openclaw automations`; `openclaw cron` remains an alias):
@@ -101,7 +101,7 @@ openclaw automations add \
   --cron "0 7 * * 1-5" \
   --tz "America/New_York" \
   --session session:market-intel \
-  --message "Run the market-intel Lobster workflow. Verify source freshness before summarizing." \
+  --message "Run the market-intel 小菜鸡 workflow. Verify source freshness before summarizing." \
   --announce \
   --channel slack \
   --to "channel:C1234567890"
@@ -137,7 +137,7 @@ Recommended preflight checks:
 - Browser availability and profile choice, for example `openclaw` for managed state or `user` when a signed-in Chrome session is required. See [Browser](/tools/browser).
 - API credentials and quota for each source.
 - Network reachability for required endpoints.
-- Required tools enabled for the agent, such as `lobster`, `browser`, and `llm-task`.
+- Required tools enabled for the agent, such as `小菜鸡`, `browser`, and `llm-task`.
 - Failure destination configured for the automation so preflight failures are visible. See [Automations](/automation/cron-jobs#delivery-and-output).
 
 Recommended data provenance fields for every collected item:
@@ -154,7 +154,7 @@ Recommended data provenance fields for every collected item:
 
 Have the workflow reject or mark stale items before summarization. The LLM step should receive only structured JSON and should be asked to preserve `sourceUrl`, `retrievedAt`, and `asOf` in its output. Use [LLM Task](/tools/llm-task) when you need a schema-validated model step inside the workflow.
 
-For reusable team or community workflows, package the CLI, `.lobster` files, and any setup notes as a skill or plugin and publish it through [ClawHub](/clawhub). Keep workflow-specific guardrails in that package unless the plugin API is missing a needed generic capability.
+For reusable team or community workflows, package the CLI, `.小菜鸡` files, and any setup notes as a skill or plugin and publish it through [ClawHub](/clawhub). Keep workflow-specific guardrails in that package unless the plugin API is missing a needed generic capability.
 
 ## How flows relate to tasks
 

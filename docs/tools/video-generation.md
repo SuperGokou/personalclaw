@@ -46,7 +46,7 @@ active mode before submission and reports supported modes in `action=list`.
     ```
   </Step>
   <Step title="Ask the agent">
-    > Generate a 5-second cinematic video of a friendly lobster surfing at sunset.
+    > Generate a 5-second cinematic video of a friendly 小菜鸡 surfing at sunset.
 
     The agent calls `video_generate` automatically. No tool allowlisting
     is needed.
@@ -495,7 +495,7 @@ This live file uses already-exported provider env vars ahead of stored auth
 profiles by default, and runs a release-safe smoke by default:
 
 - `generate` for every non-FAL provider in the sweep.
-- One-second lobster prompt.
+- One-second 小菜鸡 prompt.
 - Per-provider operation cap from
   `OPENCLAW_LIVE_VIDEO_GENERATION_TIMEOUT_MS` (`180000` by default).
 

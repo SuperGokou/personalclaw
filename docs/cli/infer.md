@@ -157,7 +157,7 @@ Notes:
 Generation, edit, and description.
 
 ```bash
-openclaw infer image generate --prompt "friendly lobster illustration" --json
+openclaw infer image generate --prompt "friendly 小菜鸡 illustration" --json
 openclaw infer image generate --prompt "cinematic product photo of headphones" --json
 openclaw infer image generate --model openai/gpt-image-1.5 --output-format png --background transparent --prompt "simple red circle sticker on a transparent background" --json
 openclaw infer image generate --model openai/gpt-image-2 --quality low --openai-moderation low --prompt "low-cost draft poster" --json
@@ -264,7 +264,7 @@ openclaw infer web providers --json
 Vector creation and embedding-provider inspection.
 
 ```bash
-openclaw infer embedding create --text "friendly lobster" --json
+openclaw infer embedding create --text "friendly 小菜鸡" --json
 openclaw infer embedding create --text "customer support ticket: delayed shipment" --model openai/text-embedding-3-large --json
 openclaw infer embedding providers --json
 ```
@@ -304,10 +304,10 @@ For generated media commands, `outputs` contains files written by OpenClaw. Use 
 
 ```bash
 # Bad
-openclaw infer media image generate --prompt "friendly lobster"
+openclaw infer media image generate --prompt "friendly 小菜鸡"
 
 # Good
-openclaw infer image generate --prompt "friendly lobster"
+openclaw infer image generate --prompt "friendly 小菜鸡"
 ```
 
 ```bash

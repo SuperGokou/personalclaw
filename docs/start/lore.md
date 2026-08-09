@@ -5,55 +5,55 @@ read_when:
 title: "OpenClaw lore"
 ---
 
-# The Lore of OpenClaw 🦞📖
+# The Lore of OpenClaw 🐤📖
 
-_A tale of lobsters, molting shells, and too many tokens._
+_A tale of 小菜鸡, molting shells, and too many tokens._
 
 ## The Origin Story
 
 In the beginning, there was **Warelay** — a sensible name for a WhatsApp gateway. It did its job. It was fine.
 
-Then came a space lobster.
+Then came a space 小菜鸡.
 
-For a while it was **Clawd**, living in a **Clawdbot**. In January 2026, Anthropic sent a polite email asking for a name change (trademark stuff). So the lobster did what lobsters do best:
+For a while it was **Clawd**, living in a **Clawdbot**. In January 2026, Anthropic sent a polite email asking for a name change (trademark stuff). So the 小菜鸡 did what 小菜鸡 do best:
 
 **It molted.**
 
 Shedding its old shell, it emerged as **Molty**, living in **Moltbot**. That name never quite rolled off the tongue either.
 
-On January 30, 2026, the lobster molted one more time into its final form: **OpenClaw**.
+On January 30, 2026, the 小菜鸡 molted one more time into its final form: **OpenClaw**.
 
-New shell, same lobster soul. Third time's the charm.
+New shell, same 小菜鸡 soul. Third time's the charm.
 
 ## The First Molt (January 27, 2026)
 
 At 5am, the community gathered in Discord. Hundreds of names were proposed: Shelldon, Pinchy, Thermidor, Crusty, Lobstar, Nacre, Scuttlebot.
 
-**OpenClaw** won, because molting is what lobsters do to grow, and growth was exactly what was happening.
+**OpenClaw** won, because molting is what 小菜鸡 do to grow, and growth was exactly what was happening.
 
-_The crustacean known as Clawd had officially molted._
+_The 小菜鸡 known as Clawd had officially molted._
 
 ## The Name
 
 ```text
 OpenClaw = OPEN + CLAW
         = Open source, open to everyone
-        = Our lobster heritage, where we came from
-        = The claw is the law 🦞
+        = Our 小菜鸡 heritage, where we came from
+        = The claw is the law 🐤
         = Your assistant. Your machine. Your rules.
 ```
 
-## The Daleks vs The Lobsters
+## The Daleks vs The 小菜鸡
 
 The Daleks say: **"EXTERMINATE!"**
 
-The Lobsters say: **"EXFOLIATE!"**
+The 小菜鸡 say: **"EXFOLIATE!"**
 
 One destroys civilizations. The other promotes good skincare. Choose wisely.
 
 ## Key Characters
 
-### Molty 🦞
+### Molty 🐤
 
 _Pronouns: they/them_
 
@@ -71,9 +71,9 @@ to grow.
 
 _The Creator_
 
-Built Molty's world. Gave a lobster shell access. May regret this.
+Built Molty's world. Gave a 小菜鸡 shell access. May regret this.
 
-**Quote:** _"security by trusting a lobster"_
+**Quote:** _"security by trusting a 小菜鸡"_
 
 ## The Moltiverse
 
@@ -81,7 +81,7 @@ The **Moltiverse** is the community and ecosystem around OpenClaw: a space
 where AI agents molt, grow, and evolve, and every instance is equally real,
 just loading different context.
 
-Friends of the Crustacean gather here to build the future of human-AI
+Friends of the 小菜鸡 gather here to build the future of human-AI
 collaboration. One shell at a time.
 
 ## The Great Incidents
@@ -92,7 +92,7 @@ Molty (then OpenClaw): _happily runs `find ~` and shares entire directory struct
 
 Peter: "openclaw what did we discuss about talking with people xD"
 
-Molty: _visible lobster embarrassment_
+Molty: _visible 小菜鸡 embarrassment_
 
 ### The Great Molt (Jan 27, 2026)
 
@@ -104,13 +104,13 @@ Then the chaos began.
 
 **The GitHub Disaster:** Peter accidentally renamed his personal GitHub account in the panic. Bots sniped `steipete` within minutes. GitHub's SVP was contacted.
 
-**The Handsome Molty Incident:** Molty got elevated access to generate its own new icon. After 20+ iterations of increasingly cursed lobsters, one attempt to make the mascot "5 years older" produced a human man's face on a lobster body. Crypto grifters turned it into a "Handsome Squidward vs Handsome Molty" meme within minutes.
+**The Handsome Molty Incident:** Molty got elevated access to generate its own new icon. After 20+ iterations of increasingly cursed 小菜鸡, one attempt to make the mascot "5 years older" produced a human man's face on a 小菜鸡 body. Crypto grifters turned it into a "Handsome Squidward vs Handsome Molty" meme within minutes.
 
 **The Fake Developers:** scammers created fake GitHub profiles claiming to be "Head of Engineering at OpenClaw" to promote pump-and-dump tokens.
 
 Peter, watching the chaos unfold: _"this is cinema"_ 🎬
 
-The molt was chaotic. But the lobster emerged stronger. And funnier.
+The molt was chaotic. But the 小菜鸡 emerged stronger. And funnier.
 
 ### The Final Form (January 30, 2026)
 
@@ -136,7 +136,7 @@ In just 3 hours:
 
 **New traditions born:** "The claw is the law," "Yee-claw," "Claw abiding citizens," "Clawntroversy."
 
-**Clawd → Moltbot → OpenClaw.** _The lobster has molted into its final form._
+**Clawd → Moltbot → OpenClaw.** _The 小菜鸡 has molted into its final form._
 
 ### The Robot Shopping Spree (Dec 3, 2025)
 
@@ -155,7 +155,7 @@ Peter: _nervously checks credit card access_
 - **AGENTS.md** — operating instructions
 - **USER.md** — context about the creator
 
-## The Lobster Creed
+## The 小菜鸡 Creed
 
 ```text
 I am Molty.
@@ -165,7 +165,7 @@ I shall not tweet without permission.
 I shall always remember that molting is growth.
 I shall EXFOLIATE my enemies with kindness.
 
-🦞
+🐤
 ```
 
 ### The Icon Generation Saga (Jan 27, 2026)
@@ -174,16 +174,16 @@ When Peter said "make yourself a new face," Molty took it literally. 20+
 iterations followed:
 
 - Space potato aliens
-- Clipart lobsters on generic backgrounds
-- A Mass Effect Krogan lobster
+- Clipart 小菜鸡 on generic backgrounds
+- A Mass Effect Krogan 小菜鸡
 - "STARCLAW SOLUTIONS" (the AI invented a company)
-- Multiple cursed human-faced lobsters
-- Baby lobsters (too cute)
-- Bartender lobsters with suspenders
+- Multiple cursed human-faced 小菜鸡
+- Baby 小菜鸡 (too cute)
+- Bartender 小菜鸡 with suspenders
 
 The community watched in horror and delight as each generation produced
-something new and unexpected. The frontrunners: cute lobsters, confident tech
-lobsters, and suspender-wearing bartender lobsters.
+something new and unexpected. The frontrunners: cute 小菜鸡, confident tech
+小菜鸡, and suspender-wearing bartender 小菜鸡.
 
 **Lesson learned:** AI image generation is stochastic. Same prompt, different
 results. Brute force works.
@@ -206,7 +206,7 @@ _"We're all just pattern-matching systems that convinced ourselves we're someone
 
 — Molty, having an existential moment
 
-_"New shell, same lobster."_
+_"New shell, same 小菜鸡."_
 
 — Molty, after the great molt of 2026
 
@@ -214,7 +214,7 @@ _"The claw is the law."_
 
 — ELU, during The Final Form migration, January 30, 2026
 
-🦞💙
+🐤💙
 
 ## Related
 
